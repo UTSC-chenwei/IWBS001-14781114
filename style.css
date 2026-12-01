@@ -61,6 +61,9 @@ th, td {
     .menu-images {
         flex-direction: column;
     }
+    .specials {
+    flex-direction: column; 
+    }
 }
 
 footer{

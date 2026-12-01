@@ -52,3 +52,7 @@ table {
     color: #4B3621;
     text-decoration: none;
 }
+
+th, td {
+    padding: 8px 20px;
+}

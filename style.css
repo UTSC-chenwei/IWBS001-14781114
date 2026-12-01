@@ -42,3 +42,8 @@ p {
     justify-content: center;
     gap: 20px;
 }
+
+table {
+    display: flex;
+    justify-content: center;
+}

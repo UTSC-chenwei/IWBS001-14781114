@@ -47,3 +47,8 @@ table {
     display: flex;
     justify-content: center;
 }
+
+.menu-images a {
+    color: #4B3621;
+    text-decoration: none;
+}

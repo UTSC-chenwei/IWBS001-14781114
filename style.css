@@ -62,3 +62,10 @@ th, td {
         flex-direction: column;
     }
 }
+
+footer{
+    background-color：#6F4E37;
+     color: white;
+    padding: 15px;
+    margin-top: 30px;
+}

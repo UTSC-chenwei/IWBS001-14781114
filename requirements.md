@@ -2,14 +2,15 @@
 
 ## Top 3 Priority Requirements
 
-- [ ] Display opening hours on every page.
-- [ ] Show a menu with breakfast, lunch, drinks and prices.
-- [ ] Make the website friendly and easy to read.
+- [x] Display opening hours on every page.
+- [x] Show a menu with breakfast, lunch, drinks and prices.
+- [x] Make the website mobile-friendly and easy to read.
 
 ## Other Requirements
 
-- [ ] Create a welcoming Home page with cafe photos.
-- [ ] Highlight weekly specials.
-- [ ] Include the cafe address, map and contact details.
-- [ ] Use warm and friendly colors throughout the website.
+- [x] Create a welcoming Home page with cafe photos.
+- [x] Highlight weekly specials.
+- [x] Include the cafe address, map and contact details.
+- [x] Use warm and friendly colors throughout the website.
+
 

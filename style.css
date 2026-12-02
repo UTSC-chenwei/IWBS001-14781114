@@ -94,3 +94,7 @@ footer{
     width: 80%;
     max-width: 800px;
 }
+.card img {
+    width: 200px;
+    height: 150px;
+}

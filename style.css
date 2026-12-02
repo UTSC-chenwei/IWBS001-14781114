@@ -64,6 +64,7 @@ th, td {
     .specials {
     flex-direction: column; 
     }
+}
  @media (max-width: 800px) {
     .specials {
         flex-direction: column;

@@ -61,9 +61,6 @@ th, td {
     .menu-images {
         flex-direction: column;
     }
-    .specials {
-    flex-direction: column; 
-    }
 }
  @media (max-width: 800px) {
     .specials {

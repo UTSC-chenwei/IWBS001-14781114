@@ -86,3 +86,7 @@ footer{
     padding: 20px;
     text-align: center;
 }
+.location-map {
+    width: 80%;
+    max-width: 600px;
+}
